@@ -11,8 +11,8 @@
  * **データを作り直したら `cd pipeline && npm run build:brand` も回すこと。**
  */
 export const OG_FACTS = {
-  count: 2987,
+  count: 2988,
   averageManYen: 694,
   fiscalPeriod: "2025年5月期〜2026年8月期",
-  alt: "OpenReport — 有価証券報告書の数値のまま、2,987社の平均年収。対象社数 2,987社、全体平均 694万円、対象期間・出典 2025年5月期〜2026年8月期・金融庁 EDINET",
+  alt: "OpenReport — 有価証券報告書の数値のまま、2,988社の平均年収。対象社数 2,988社、全体平均 694万円、対象期間・出典 2025年5月期〜2026年8月期・金融庁 EDINET",
 } as const;
