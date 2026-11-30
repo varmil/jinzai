@@ -1,0 +1,45 @@
+{
+ "month": "2026-11",
+ "yardstick": "1",
+ "stats": {
+  "n": 64,
+  "subjective": 0.5781,
+  "fact": 7.0938,
+  "external": 0.6094,
+  "reader": 0.9219,
+  "escape": 0.125,
+  "chars": 421.7031
+ },
+ "byModel": {
+  "claude-sonnet-5-5@xhigh": {
+   "n": 64,
+   "subjective": 0.5781,
+   "fact": 7.0938,
+   "external": 0.6094,
+   "reader": 0.9219,
+   "escape": 0.125,
+   "chars": 421.7031
+  }
+ },
+ "baseline": {
+  "subjective": 1.3655,
+  "fact": 5.8213,
+  "external": 0.1507,
+  "reader": 0.2791,
+  "escape": 0.1541,
+  "chars": 364.2128
+ },
+ "judged": true,
+ "drifts": [
+  {
+   "metric": "subjective",
+   "value": 0.5781,
+   "baseline": 1.3655
+  }
+ ],
+ "lines": {
+  "minCompanies": 50,
+  "maxRelativeShift": 0.3,
+  "maxExternalDrop": 0.1
+ }
+}
