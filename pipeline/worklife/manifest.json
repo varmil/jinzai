@@ -1,11 +1,11 @@
 {
   "source": "厚生労働省 女性の活躍推進企業データベース オープンデータ（全件版）",
   "url": "https://positive-ryouritsu.mhlw.go.jp/positivedb/opendata/",
-  "file": "99_20261201_utf8.zip",
-  "sha256": "3388200eac420865afd98dfb4a3b1ea3bc5f304b5a5e2dc0e2dd53cfdbccf953",
-  "bytes": 11631617,
-  "fetchedAt": "2026-12-01",
-  "sourceRows": 67046,
-  "matched": 2671,
+  "file": "99_20261202_utf8.zip",
+  "sha256": "dbc0f90602eb39b3785ed73e59f0b4070d74f10c958fef9ece9b0644b149877f",
+  "bytes": 11639897,
+  "fetchedAt": "2026-12-02",
+  "sourceRows": 67087,
+  "matched": 2672,
   "written": 2420
 }
